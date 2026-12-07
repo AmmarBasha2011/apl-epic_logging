@@ -1,0 +1,20 @@
+{
+  "name": "epic_logging",
+  "package": "epic-logging",
+  "version": "1.0.0",
+  "title": "مكتبة epic_logging — مكتبة epic للغة APL للغة APL",
+  "description": "مكتبة epic للغة APL. كلمات عربية للغة APL تلف حزمة epic.",
+  "entry": "epic_logging_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "epic-logging"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "epic_logging"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-epic_logging"
+}
